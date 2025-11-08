@@ -1,0 +1,44 @@
+{
+  "name": "ngsoft/observable",
+  "description": "Event dispatcher",
+  "version": "1.0.0",
+  "keywords": [
+    "observable",
+    "event",
+    "dispatcher"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Aymeric Anger",
+      "role": "Developer",
+      "homepage": "https://github.com/ngsoft"
+    }
+  ],
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true,
+    "process-timeout": 0,
+    "platform-check": false
+  },
+  "autoload": {
+    "psr-4": {
+      "Observable\\": "src/"
+    }
+  },
+  "scripts": {},
+  "suggest": {},
+  "provide": {
+    "psr/event-dispatcher-implementation": "1.0"
+  },
+  "require": {
+    "php": ">=8.2",
+    "psr/event-dispatcher": "^1"
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.89",
+    "symfony/var-dumper": "^7|^8"
+  }
+}
